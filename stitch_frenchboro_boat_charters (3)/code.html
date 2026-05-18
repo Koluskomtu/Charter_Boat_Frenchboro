@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;family=Libre+Franklin:wght@400;600&amp;family=Archivo+Narrow:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e1e3e4",
+                    "primary": "#002046",
+                    "on-tertiary-container": "#493f17",
+                    "surface-container": "#edeeef",
+                    "primary-fixed": "#d6e3ff",
+                    "tertiary": "#6a5e33",
+                    "outline": "#74777f",
+                    "surface-container-low": "#f3f4f5",
+                    "secondary-fixed": "#cee5ff",
+                    "on-secondary-fixed-variant": "#33495e",
+                    "on-secondary-fixed": "#041d30",
+                    "tertiary-fixed": "#f3e2ac",
+                    "primary-fixed-dim": "#aec7f7",
+                    "primary-container": "#1b365d",
+                    "secondary": "#4a6077",
+                    "inverse-surface": "#2e3132",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#d6c692",
+                    "surface": "#f8f9fa",
+                    "secondary-fixed-dim": "#b2c9e2",
+                    "surface-bright": "#f8f9fa",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#191c1d",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-tertiary-fixed-variant": "#51461e",
+                    "on-primary-container": "#87a0cd",
+                    "on-tertiary-fixed": "#231b00",
+                    "secondary-container": "#cbe2fc",
+                    "on-background": "#191c1d",
+                    "background": "#f8f9fa",
+                    "inverse-primary": "#aec7f7",
+                    "surface-dim": "#d9dadb",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c4c6cf",
+                    "on-primary-fixed-variant": "#2e476f",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#465f88",
+                    "surface-container-high": "#e7e8e9",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "on-secondary-container": "#4f657b",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#001b3d",
+                    "on-surface-variant": "#44474e",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#baaa79",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Libre Franklin"],
+                    "body-lg": ["Libre Franklin"],
+                    "display-lg": ["Montserrat"],
+                    "label-caps": ["Archivo Narrow"],
+                    "headline-md": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.salt-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCxAZ6mB1DirePdR-WS9cfiQZ3F7cfoCUN9PjnaAoB7KUoKPmndHwtnVQKesJcGQfrtCWZ9BUwsQGVBlLda8eisDtswYuslKJKv67_1DgaW9oYaagS1myH9wIVs0r8SHPNYzos2OABCFOi7l0pVc5t6_np_6QL7q91hJDwnIpBAhH-AsGHFVYcwbyn_BtDuG2ITXnzJccGPz8I7c2vjfESah4G9t1Ckph-C1YvBbpGGjdMt9zxwifDP0F32rx-TVcrIs3wEyImwrgE)
+    }</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<nav class="bg-surface/90 backdrop-blur-md sticky top-0 z-50 border-b-2 border-primary/10 shadow-sm">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">
+                Frenchboro Charters
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Excursions</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">Contact</a>
+</div>
+<button class="bg-[#FF5722] text-white px-6 py-2 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all salt-texture">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-[409px] min-h-[300px] flex items-center overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale-[20%] brightness-50" data-alt="A cinematic, wide-angle shot of a classic Downeast-style lobster boat cutting through the deep blue Atlantic waters off the coast of Maine. The lighting is low-angle early morning sun, casting long, sharp shadows and highlighting the salt spray. The atmosphere is rugged and professional, with a color palette of navy blues, slate greys, and crisp whites. The focus is sharp on the weathered wooden details of the vessel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSMUve0nrpBEvPUxi8cs_itgdCWgnkOb9xbAkP7mZSO2RMu0fKIAjGtLEc35Bm81Cho9d2GPQfISknhx8tXBOC-6SR-XzNoY1KYuTmyOUzJZUQMCvXGUMIT4DCLBGwikHhlvH_BT3W255VFp9YOUK6lAKe_RSVZrAart8SA0V4rS35mJ-yZOjAS_hPhIQhVkwu6y1iA5bKBn4WdGzGmV9pSxrDwxO2gopvVYI0SXqMQ8wQlBEmTer55UqCMcBxtbEE5yuUa-ShVDI"/>
+<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white max-w-2xl">
+                Reserve Your Passage
+            </h1>
+<p class="mt-4 text-white/90 font-body-lg text-body-lg max-w-xl">
+                Secure your journey through the rugged beauty of the Maine coast. Professional charter services tailored to your itinerary.
+            </p>
+</div>
+</header>
+<main class="py-16 md:py-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Booking Form -->
+<section class="lg:col-span-7 bg-white p-8 md:p-12 border border-primary/5 shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[128px]">anchor</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Charter Inquiry</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-primary mb-2">Name</label>
+<input class="border-t-0 border-x-0 border-b-2 border-outline/30 focus:ring-0 focus:border-primary bg-transparent py-3 font-body-md text-body-md" placeholder="Full Name" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-primary mb-2">Email Address</label>
+<input class="border-t-0 border-x-0 border-b-2 border-outline/30 focus:ring-0 focus:border-primary bg-transparent py-3 font-body-md text-body-md" placeholder="email@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-primary mb-2">Trip Type</label>
+<select class="border-t-0 border-x-0 border-b-2 border-outline/30 focus:ring-0 focus:border-primary bg-transparent py-3 font-body-md text-body-md">
+<option>Private Charter</option>
+<option>Frenchboro Ferry</option>
+<option>Scenic Sunset</option>
+<option>Commercial Transport</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-primary mb-2">Preferred Date</label>
+<input class="border-t-0 border-x-0 border-b-2 border-outline/30 focus:ring-0 focus:border-primary bg-transparent py-3 font-body-md text-body-md" type="date"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-primary mb-2">Passengers</label>
+<input class="border-t-0 border-x-0 border-b-2 border-outline/30 focus:ring-0 focus:border-primary bg-transparent py-3 font-body-md text-body-md" max="12" min="1" placeholder="1-12" type="number"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-primary mb-2">Your Message</label>
+<textarea class="border-t-0 border-x-0 border-b-2 border-outline/30 focus:ring-0 focus:border-primary bg-transparent py-3 font-body-md text-body-md resize-none" placeholder="Describe your trip goals or specific requirements..." rows="4"></textarea>
+</div>
+<button class="w-full md:w-auto bg-primary text-on-primary px-12 py-4 font-label-caps text-label-caps uppercase tracking-[0.2em] hover:bg-primary-container transition-all flex items-center justify-center gap-3 active:scale-95 salt-texture" type="submit">
+                        Send Inquiry
+                        <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</section>
+<!-- Sidebar Info -->
+<aside class="lg:col-span-5 space-y-gutter">
+<!-- Terminal Info -->
+<div class="bg-surface-container-low p-8 border border-outline/10">
+<h3 class="font-headline-md text-headline-md text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+                        Departure Points
+                    </h3>
+<div class="space-y-6">
+<div class="border-l-4 border-primary pl-4">
+<p class="font-label-caps text-label-caps text-secondary">Bass Harbor Terminal</p>
+<p class="text-body-md font-body-md mt-1">Main St, Bernard, ME 04612</p>
+<p class="text-on-surface-variant text-sm italic">Primary hub for Frenchboro islanders.</p>
+</div>
+<div class="border-l-4 border-primary pl-4">
+<p class="font-label-caps text-label-caps text-secondary">Manset Docking</p>
+<p class="text-body-md font-body-md mt-1">Shore Rd, Southwest Harbor, ME 04679</p>
+<p class="text-on-surface-variant text-sm italic">Preferred for private excursions.</p>
+</div>
+</div>
+</div>
+<!-- Contact Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-6">
+<div class="bg-primary text-on-primary p-8 salt-texture">
+<span class="material-symbols-outlined text-[#FF5722] mb-4">call</span>
+<p class="font-label-caps text-label-caps opacity-70">Direct Line</p>
+<p class="font-headline-md text-headline-md">(207) 555-0198</p>
+</div>
+<div class="bg-secondary text-on-secondary p-8 salt-texture">
+<span class="material-symbols-outlined text-tertiary-fixed mb-4">mail</span>
+<p class="font-label-caps text-label-caps opacity-70">Email Dispatch</p>
+<p class="font-body-lg font-body-lg truncate">charters@frenchboro.me</p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Travel Tips Section -->
+<section class="bg-surface-container-highest py-24">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary">Island Travel Protocol</h2>
+<div class="w-16 h-1 bg-[#FF5722] mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-white p-8 flex flex-col items-center text-center border-b-4 border-primary group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 transition-transform group-hover:scale-110">schedule</span>
+<h4 class="font-label-caps text-label-caps text-primary mb-3">Arrive Early</h4>
+<p class="text-body-md text-on-surface-variant">Please arrive at the terminal at least 20 minutes before departure. Maritime schedules are tide-dependent.</p>
+</div>
+<div class="bg-white p-8 flex flex-col items-center text-center border-b-4 border-primary group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 transition-transform group-hover:scale-110">visibility</span>
+<h4 class="font-label-caps text-label-caps text-primary mb-3">Spotting Wildlife</h4>
+<p class="text-body-md text-on-surface-variant">Keep eyes peeled for seals, osprey, and occasional whales. Our captains provide live commentary during sightseeing.</p>
+</div>
+<div class="bg-white p-8 flex flex-col items-center text-center border-b-4 border-primary group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 transition-transform group-hover:scale-110">inventory_2</span>
+<h4 class="font-label-caps text-label-caps text-primary mb-3">Gear &amp; Cargo</h4>
+<p class="text-body-md text-on-surface-variant">Limited cargo space available. Please contact us for bicycles, heavy equipment, or large supply runs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Map/Visual Section -->
+<section class="h-[400px] w-full relative">
+<img class="w-full h-full object-cover grayscale" data-alt="A detailed, textured topographical map of the Maine coastline focusing on Bass Harbor and Long Island (Frenchboro). The visual is treated with a weathered, nautical chart aesthetic, featuring subtle cream and slate blue tones, compass rose details, and elegant typography. The lighting suggests a warm, antique parchment feel, reinforcing the legacy of the charter service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAHkdf__3Ym3uxYj4Cwtn5QoFIbhG09FZbEmMBRQG-vikqKGbclSVayQsw-Vm6BsnHsO3_0_L4ZzJSoTjjxksInNX3SilfCVNKnE0d_lXBhBULPMj5oWL5yVnr9zMdqJp0-XDHyxqAIrOKUcf9H36GoE1hQ2k3WWbd3JvQLN5btO8LqJ52xFJQAcDTTkLm8cbPRHjkj7TkNQzBrJkLTcfhboouTv3auEL_Uu7ztOlJB5-m4g7lWuQcsJR4DrJpyqifHpvPRbONEEo"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<div class="bg-white/95 backdrop-blur-sm p-8 shadow-2xl text-center max-w-sm">
+<p class="font-label-caps text-label-caps text-primary mb-2">Operational Area</p>
+<p class="font-body-md text-body-md text-on-surface-variant">We serve Mount Desert Island and the outer islands of Blue Hill Bay daily.</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter w-full px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto">
+<div class="space-y-4">
+<div class="font-headline-md text-headline-md text-on-primary">Frenchboro Charters</div>
+<p class="text-surface-variant font-body-md max-w-xs">© 2024 Frenchboro Charter Service. Navigating the Maine Coast with Integrity.</p>
+</div>
+<div class="flex flex-col gap-3">
+<p class="font-label-caps text-label-caps text-tertiary-fixed mb-2">Terminals</p>
+<a class="text-surface-variant hover:text-tertiary-fixed transition-colors font-body-md" href="#">Bass Harbor Terminal</a>
+<a class="text-surface-variant hover:text-tertiary-fixed transition-colors font-body-md" href="#">Manset Docking</a>
+</div>
+<div class="flex flex-col gap-3">
+<p class="font-label-caps text-label-caps text-tertiary-fixed mb-2">Resources</p>
+<a class="text-surface-variant hover:text-tertiary-fixed transition-colors font-body-md" href="#">Frenchboro History</a>
+<a class="text-surface-variant hover:text-tertiary-fixed transition-colors font-body-md" href="#">Safety Protocols</a>
+<a class="text-surface-variant hover:text-tertiary-fixed transition-colors font-body-md" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="border-t border-surface-container-highest/20 py-8 text-center px-margin-mobile">
+<p class="text-surface-variant text-xs uppercase tracking-widest font-label-caps">Licensed Merchant Mariners • U.S. Coast Guard Inspected</p>
+</div>
+</footer>
+</body></html>

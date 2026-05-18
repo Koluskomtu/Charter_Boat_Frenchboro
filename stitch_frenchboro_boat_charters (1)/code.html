@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;family=Libre+Franklin:wght@400;600&amp;family=Archivo+Narrow:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48
+    }
+.salt-grain-overlay {
+    position: relative
+    }
+.salt-grain-overlay::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBrNeOK8i_WoCoorO6Vx5zY6XRReUlv1I-naz0j3hbmII58na6ZpX0Q0IAqt4ixRtqkqcUtUImFpxahessVBZD5DvFCk1QBgiABVH_fHnbqRVSAXvbB59pDA5KX8Li4iAFBlD2iFw7-NdRhJAYJZNqy2aNYO-VmdYVA8kA1bT06YDQThO_S2az848bcyEQgOx0Lbb7CqlZEYpHxBZaDcLF4xNUH_tbWmoRLy7H5CEYlBNPpiUhVHnRIY0qD1MbRNi-P9RWTkWzkEJw);
+    opacity: 0.03;
+    pointer-events: none
+    }
+.weathered-border {
+    border-bottom: 2px solid rgba(0, 32, 70, 0.1)
+    }</style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e1e3e4",
+                        "primary": "#002046",
+                        "on-tertiary-container": "#493f17",
+                        "surface-container": "#edeeef",
+                        "primary-fixed": "#d6e3ff",
+                        "tertiary": "#6a5e33",
+                        "outline": "#74777f",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary-fixed": "#cee5ff",
+                        "on-secondary-fixed-variant": "#33495e",
+                        "on-secondary-fixed": "#041d30",
+                        "tertiary-fixed": "#f3e2ac",
+                        "primary-fixed-dim": "#aec7f7",
+                        "primary-container": "#1b365d",
+                        "secondary": "#4a6077",
+                        "inverse-surface": "#2e3132",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#d6c692",
+                        "surface": "#f8f9fa",
+                        "secondary-fixed-dim": "#b2c9e2",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed-variant": "#51461e",
+                        "on-primary-container": "#87a0cd",
+                        "on-tertiary-fixed": "#231b00",
+                        "secondary-container": "#cbe2fc",
+                        "on-background": "#191c1d",
+                        "background": "#f8f9fa",
+                        "inverse-primary": "#aec7f7",
+                        "surface-dim": "#d9dadb",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c4c6cf",
+                        "on-primary-fixed-variant": "#2e476f",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#465f88",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary-container": "#4f657b",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "on-surface-variant": "#44474e",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#baaa79",
+                        "surface-container-lowest": "#ffffff",
+                        "safety-orange": "#FF4D00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Libre Franklin"],
+                        "body-lg": ["Libre Franklin"],
+                        "display-lg": ["Montserrat"],
+                        "label-caps": ["Archivo Narrow"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary/20">
+<!-- TopNavBar -->
+<header class="bg-surface/90 backdrop-blur-md dark:bg-surface-dim/90 sticky top-0 z-50 border-b-2 border-primary/10 shadow-sm">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">
+                Frenchboro Charters
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Excursions</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-safety-orange text-white px-6 py-2 font-label-caps text-label-caps hover:brightness-110 active:scale-95 transition-all salt-grain-overlay">
+                Book Now
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[20%] sepia-[10%]" data-alt="A wide cinematic shot of a classic Maine lobster boat cutting through the dark blue Atlantic waters under a misty, overcast morning sky. The lighting is soft and natural, emphasizing the deep navy and white colors of the vessel. The atmosphere is one of rugged professional adventure, with the rocky Maine coastline visible in the hazy distance, reflecting a reliable and weathered maritime aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ7-7skuIU-6EcYxV8Wv4BUDNXBggPR8_53g0MYunZppLoTlMl-rpTGm-uKfdn1TltV4uh8S5AIcCpbwaTs6pPIFqiNFKOgmLRRYGWnrGYlM_aCTDfpSi0Ixg4LDEVhr_uXLNMRMHU5nHaA9iDxUMdIm9a2Za_wQtZaPU-vgv0Lkk7gUJGQprUN9eDse_5UqwbfRk5Vwg07U83u43G8a2LQ5AJpV1wg93AwIqpeP95IlBLVraVHirYVjJN-LyZ_g8eGqEKoQom5I4"/>
+<div class="absolute inset-0 bg-primary/40 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary-container mb-4 block">ESTABLISHED ON LONG ISLAND</span>
+<h1 class="font-display-lg text-display-lg text-white mb-6">Navigating the Maine Coast with Integrity</h1>
+<p class="font-body-lg text-body-lg text-surface-container-low max-w-lg">Dedicated to preserving the authentic maritime heritage of Frenchboro while providing safe, expert passage through the waters we've called home for generations.</p>
+</div>
+</div>
+</section>
+<!-- The Captain Section -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-highest overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover grayscale" data-alt="A detailed portrait of a weathered Maine sea captain standing on the deck of his boat, wearing a classic dark navy wool fisherman's sweater. His face shows years of experience with deep lines and a kind but firm expression, illuminated by high-contrast natural sunlight that casts sharp, heavy shadows. The background features the blurred textures of coiled nautical rope and weathered grey wood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxlJ162i39PmeQbzvgXq15Ka2ehj8nP3pAgQy621auay2Tlm2GfJOcpfsk3y25tmcraWF0zB0tlstwxD3qH2N9NlK7e0srCY9ip1sn_jyApI63-OCoE1rP0l6gw6w0nXlosWC36R53BKVvuHduiXDPCOoO7S4PwJ9YiUMHwHATf3sLksK2hx4FzfJ0gxwQVak9_RyN6mQ1scEGuIMw0ZyI7IxKQ4qg1Ox-3Ty9hMA_dCWwrvf47F1bvmvzhbX9gwFo8JmlanWczIk"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary p-8 text-white hidden md:block">
+<div class="font-display-lg text-headline-lg">20+</div>
+<div class="font-label-caps text-label-caps text-primary-fixed">Years at Sea</div>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Captain Elias Vance</h2>
+<div class="w-16 h-1 bg-safety-orange mb-8"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 italic">"The Atlantic doesn't grant respect; it demands it. Every voyage is a conversation between the vessel and the sea."</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Born and raised in Frenchboro, Captain Vance represents the fourth generation of his family to harvest and navigate these waters. With over two decades of professional chartering experience, Elias holds a 100-ton Master's License and possesses an intimate knowledge of the hidden coves and tidal secrets of the Maine coastline.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">His commitment to safety is matched only by his passion for storytelling, ensuring every passenger leaves with a deeper understanding of our island's unique culture.</p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-safety-orange" data-icon="verified_user"></span>
+<span class="font-label-caps text-label-caps">Licensed Master</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-safety-orange" data-icon="history"></span>
+<span class="font-label-caps text-label-caps">Island Native</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Vessel - Bento Grid Inspired -->
+<section class="bg-primary py-24 text-white overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-16">
+<span class="font-label-caps text-label-caps text-primary-fixed block mb-2">THE FLEET</span>
+<h2 class="font-display-lg text-headline-lg">Meet The 'Islander'</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[700px]">
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-low/10 overflow-hidden relative group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A full-length lateral view of a restored classic wooden lobster boat, painted in deep navy blue with a crisp white cabin. The boat is docked against a weathered grey wooden pier in Maine. The lighting is low-angled evening sun, highlighting the polished brass fittings and the rich texture of the cedar hull. The overall mood is one of sturdy, industrial elegance and maritime history." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvkQDrmqDNdLGcfp6JfyHetr4bBxNmhDYpmybgRwKRcm-tB6pdBw0-fSvJbhmF7cO6hCS2hovzwRYaLC8bIVf3dOawIj-KLASRNW5XUQJXcW5gGrhkBxRhUsELVwGSUC0i3iiI0SyY9YjNEEQx89pFvmCHW6khSSIdcBVwZzgisZ7HNRtwMg89VV-c7ptGI4vfBNQlOlsba5QjWisXAH78iIacw6QRr53sd3NAMstZ0M_dO4cOkmrowkVGNpbZIRmNI9Yzl9kvWjM"/>
+<div class="absolute bottom-0 left-0 p-8 bg-gradient-to-t from-primary to-transparent w-full">
+<h3 class="font-headline-md text-headline-md mb-2">38' Custom Dixon</h3>
+<p class="font-body-md text-body-md opacity-80">Restored in 2021 with modern navigation and comfort upgrades.</p>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-low/10 p-10 flex flex-col justify-center border-l-4 border-safety-orange">
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-4">SPECIFICATIONS</h4>
+<ul class="space-y-4">
+<li class="flex justify-between items-center weathered-border pb-2">
+<span class="font-body-md opacity-70">Engine</span>
+<span class="font-label-caps">450hp Cummins Diesel</span>
+</li>
+<li class="flex justify-between items-center weathered-border pb-2">
+<span class="font-body-md opacity-70">Cruising Speed</span>
+<span class="font-label-caps">18 Knots</span>
+</li>
+<li class="flex justify-between items-center weathered-border pb-2">
+<span class="font-body-md opacity-70">Capacity</span>
+<span class="font-label-caps">Up to 6 Passengers</span>
+</li>
+<li class="flex justify-between items-center">
+<span class="font-body-md opacity-70">Amenities</span>
+<span class="font-label-caps">Heated Cabin &amp; Galley</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface-container-low/10 overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="A macro close-up of a vintage nautical compass mounted on a weathered wood dashboard. The compass is made of polished brass and glass, reflecting the soft blue light of the ocean. Beside it, a worn paper chart of the Maine coast is visible. The image conveys precision, history, and the professional nature of sea navigation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-OOFIKkY82r7FsMK2n-9a1LJJQWQRAtG6Zw7iXzkAs2AxJHyYBmrps10_bpkhoAYpaS8jhJKMkXPHiLyD5V_xVwU65MAJDsPmX8BM6jqmrJi-_2NojAAq7FdbcUaBkO8bVgHinpKU8aS6rjf8JF2HAm6XNYwhdEr9LaxiHHv6RCVPFnVGY6HPkHVYoRn8-5yCE32vZAV2_3Ja9RjuNPa71Q0gvNSsWgHA9fVlYVNitxlD49hGlSbNnU-ZVmdtQi87K5aUhpkV7S4"/>
+</div>
+<div class="bg-tertiary-container p-8 text-on-tertiary-container flex flex-col justify-end salt-grain-overlay">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="anchor"></span>
+<h4 class="font-headline-md text-headline-md leading-tight">Built for the Outer Islands</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Frenchboro History Section -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">LOCAL HERITAGE</span>
+<h2 class="font-display-lg text-headline-lg text-primary">The Spirit of Long Island</h2>
+</div>
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2 order-2 md:order-1">
+<div class="space-y-8">
+<div class="border-l-4 border-primary pl-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">A Frontier at Sea</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Located eight miles off the coast of Mount Desert Island, Frenchboro (Long Island) remains one of Maine's few surviving year-round island communities. Founded in the late 1700s, it has weathered centuries of storms and economic shifts through sheer resilience.</p>
+</div>
+<div class="border-l-4 border-outline-variant pl-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Living Traditions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Today, the harbor remains the heart of the village. The rhythm of life is still dictated by the tides and the seasons. Our charters offer more than a boat ride; they offer a window into a lifestyle that has remained largely unchanged for generations.</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-label-caps text-label-caps group">
+                            LEARN MORE ABOUT OUR COMMUNITY 
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward"></span>
+</button>
+</div>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<div class="relative">
+<img class="w-full aspect-video object-cover" data-alt="A wide-angle landscape shot of the Frenchboro harbor at low tide. Small, colorful wooden fishing shacks line the rocky shore, with piles of lobster traps in safety orange and deep green stacked neatly. The water is glassy and reflects the warm, golden light of a late afternoon sun. The scene is quiet, peaceful, and authentically Maine, emphasizing the local expertise and island history." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmWGRXhu_3jEnM7uBH0mTqFbX_5B_KeaIX9xpub51zzxAJYbide0J7fbRw8DMI7gZ-PVZV_ztwexPJirfDWOiaPO78fDJ1IFMGzhmD3LWTVVvb_8OcwpZNHBDOfOJgDdbpD7kE4uXo9XKU9GKlpauJk9E_p0pDnvZzTAcqLoqKJc0atXWb4MelOyX70khzBn5qW15FnU3Ljagw4pHJQkUiS7HtMDKBzw7UFX7CHXYll68mLFw6QSHZO5KHAy5Y5eEaLw00zJkVaiA"/>
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-safety-orange"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust / Testimonial Section -->
+<section class="bg-surface-container-low py-24 px-margin-desktop">
+<div class="max-w-container-max mx-auto text-center">
+<div class="max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-4xl text-safety-orange mb-6" data-icon="format_quote"></span>
+<p class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8 leading-tight">"Captain Elias knows these waters like the back of his hand. We felt completely safe and learned more about Maine history in four hours than we did in a week of touring."</p>
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 bg-primary rounded-full mb-4 flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="person"></span>
+</div>
+<span class="font-label-caps text-label-caps text-primary">DR. SARAH JENKINS</span>
+<span class="text-xs text-on-surface-variant opacity-60">Portland, Maine</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-black border-t-4 border-surface-container-highest/20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter w-full px-margin-desktop py-16 max-w-container-max mx-auto">
+<div>
+<div class="font-headline-md text-headline-md text-on-primary mb-6">Frenchboro Charters</div>
+<p class="font-body-md text-body-md text-surface-variant max-w-xs mb-8">© 2024 Frenchboro Charter Service. Navigating the Maine Coast with Integrity.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-primary cursor-pointer hover:text-tertiary-fixed transition-colors" data-icon="anchor"></span>
+<span class="material-symbols-outlined text-on-primary cursor-pointer hover:text-tertiary-fixed transition-colors" data-icon="sailing"></span>
+<span class="material-symbols-outlined text-on-primary cursor-pointer hover:text-tertiary-fixed transition-colors" data-icon="waves"></span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-on-primary mb-2">QUICK LINKS</h4>
+<a class="font-body-md text-body-md text-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Bass Harbor Terminal</a>
+<a class="font-body-md text-body-md text-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Manset Docking</a>
+<a class="font-body-md text-body-md text-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Frenchboro History</a>
+<a class="font-body-md text-body-md text-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Safety Protocols</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-on-primary mb-2">CONTACT</h4>
+<p class="font-body-md text-body-md text-surface-variant">Lunt's Harbor, Long Island<br/>Frenchboro, ME 04635</p>
+<p class="font-body-md text-body-md text-surface-variant">(207) 555-0198</p>
+<a class="font-body-md text-body-md text-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>
